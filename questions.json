@@ -1,0 +1,3245 @@
+{
+ "note": "500 questions from Jevoodle's drawing-twin fingerprint (server/data/questions.json, jev-1.14.0-fp-v1) plus 40 extra questions. 'surprising' marks questions about what a thing is or feels like, with no shape, letter or logo words, fixed before any results were seen (December 17, 2026, about 2:30 AM CST).",
+ "questions": [
+  {
+   "id": "f552",
+   "text": "Is the drawing lying horizontally?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f501",
+   "text": "Is the drawing taller than it is wide?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f283",
+   "text": "Does the drawing visibly include a body?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f282",
+   "text": "Does the drawing visibly include a head?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f696",
+   "text": "Does the drawing contain at least 1 vertical supports?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f486",
+   "text": "Is the main subject of the drawing a living thing?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f794",
+   "text": "Does the drawing contain at least 3 protruding parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f553",
+   "text": "Is the drawing standing vertically?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f756",
+   "text": "Does the drawing contain at least 2 visible legs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f295",
+   "text": "Does the drawing visibly include a stem?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f788",
+   "text": "Does the drawing contain at least 3 straight line segments?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f409",
+   "text": "Is the main subject of the drawing a animal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f706",
+   "text": "Does the drawing contain at least 1 visible legs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f590",
+   "text": "Is the drawing shown with a long thin extension?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f724",
+   "text": "Does the drawing contain at least 1 faces?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f692",
+   "text": "Does the drawing contain at least 1 crossing lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f780",
+   "text": "Does the drawing contain at least 2 thin extensions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f337",
+   "text": "Does the drawing visibly include a shaft?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f627",
+   "text": "Is the drawing shown with a long horizontal base?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f476",
+   "text": "Is the main subject of the drawing a thing used for transportation?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f670",
+   "text": "Is the drawing shown with an object attached to another?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f746",
+   "text": "Does the drawing contain at least 2 vertical supports?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f742",
+   "text": "Does the drawing contain at least 2 crossing lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f686",
+   "text": "Does the drawing contain at least 1 dots?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f667",
+   "text": "Is the drawing shown with one object above another?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f737",
+   "text": "Does the drawing contain at least 2 closed loops?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f772",
+   "text": "Does the drawing contain at least 2 stripes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f682",
+   "text": "Does the drawing contain at least 1 ovals?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f547",
+   "text": "Is the drawing pointing up?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f744",
+   "text": "Does the drawing contain at least 2 protruding parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f792",
+   "text": "Does the drawing contain at least 3 crossing lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f681",
+   "text": "Does the drawing contain at least 1 circles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f546",
+   "text": "Is the drawing pointing right?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f687",
+   "text": "Does the drawing contain at least 1 closed loops?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f514",
+   "text": "Is the drawing made mostly of curved lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f730",
+   "text": "Does the drawing contain at least 1 thin extensions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f673",
+   "text": "Is the drawing shown with a body supported by legs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f259",
+   "text": "Does the drawing visibly include a tail?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f776",
+   "text": "Does the drawing contain at least 2 straight edges?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f591",
+   "text": "Is the drawing shown with a central stem?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f770",
+   "text": "Does the drawing contain at least 2 arcs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f284",
+   "text": "Does the drawing visibly include a face?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f705",
+   "text": "Does the drawing contain at least 1 visible eyes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f626",
+   "text": "Is the drawing shown with a simple silhouette?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f789",
+   "text": "Does the drawing contain at least 3 curved line segments?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f707",
+   "text": "Does the drawing contain at least 1 visible wheels?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f720",
+   "text": "Does the drawing contain at least 1 arcs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f765",
+   "text": "Does the drawing contain at least 2 unconnected strokes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f799",
+   "text": "Does the drawing contain at least 3 branches?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f683",
+   "text": "Does the drawing contain at least 1 triangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f751",
+   "text": "Does the drawing contain at least 2 spokes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f716",
+   "text": "Does the drawing contain at least 1 nested shapes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f487",
+   "text": "Is the main subject of the drawing a edible thing?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f757",
+   "text": "Does the drawing contain at least 2 visible wheels?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f752",
+   "text": "Does the drawing contain at least 2 peaks?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f441",
+   "text": "Is the main subject of the drawing a vehicle?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f472",
+   "text": "Is the main subject of the drawing a thing found in a forest?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f477",
+   "text": "Is the main subject of the drawing a thing used for eating?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f334",
+   "text": "Does the drawing visibly include a loop?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f545",
+   "text": "Is the drawing pointing left?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f750",
+   "text": "Does the drawing contain at least 2 rays?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f741",
+   "text": "Does the drawing contain at least 2 parallel lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f404",
+   "text": "Does the drawing visibly include a stick?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f585",
+   "text": "Is the drawing shown with a wide top and narrow base?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f732",
+   "text": "Does the drawing contain at least 2 ovals?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f790",
+   "text": "Does the drawing contain at least 3 pointed corners?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f698",
+   "text": "Does the drawing contain at least 1 holes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f635",
+   "text": "Is the drawing shown with several peaks?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f763",
+   "text": "Does the drawing contain at least 2 long lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f787",
+   "text": "Does the drawing contain at least 3 closed loops?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f544",
+   "text": "Is the drawing drawn at an angle?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f791",
+   "text": "Does the drawing contain at least 3 parallel lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f592",
+   "text": "Is the drawing shown with a hollow center?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f650",
+   "text": "Is the drawing shown with an oval body?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f492",
+   "text": "Is the main subject of the drawing a object with moving parts?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f726",
+   "text": "Does the drawing contain at least 1 straight edges?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f577",
+   "text": "Is the drawing shown with repeated parallel lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f420",
+   "text": "Is the main subject of the drawing a food?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f665",
+   "text": "Is the drawing shown with a broad silhouette?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f715",
+   "text": "Does the drawing contain at least 1 unconnected strokes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f542",
+   "text": "Is the drawing drawn from the side?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f614",
+   "text": "Is the drawing shown with no eyes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f432",
+   "text": "Is the main subject of the drawing a household object?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f595",
+   "text": "Is the drawing shown with a pointed tip?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f461",
+   "text": "Is the main subject of the drawing a outdoor object?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f482",
+   "text": "Is the main subject of the drawing a thing made of metal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f493",
+   "text": "Is the main subject of the drawing a object that can fly?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f762",
+   "text": "Does the drawing contain at least 2 short marks?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f470",
+   "text": "Is the main subject of the drawing a thing found on a farm?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f489",
+   "text": "Is the main subject of the drawing a handheld thing?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f719",
+   "text": "Does the drawing contain at least 1 zigzags?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f684",
+   "text": "Does the drawing contain at least 1 rectangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f653",
+   "text": "Is the drawing shown with a circular head?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f777",
+   "text": "Does the drawing contain at least 2 curved edges?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f281",
+   "text": "Does the drawing visibly include a neck?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f410",
+   "text": "Is the main subject of the drawing a mammal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f749",
+   "text": "Does the drawing contain at least 2 branches?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f664",
+   "text": "Is the drawing shown with a narrow silhouette?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f575",
+   "text": "Is the drawing shown with nested shapes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f796",
+   "text": "Does the drawing contain at least 3 vertical supports?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f440",
+   "text": "Is the main subject of the drawing a machine?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f504",
+   "text": "Is the drawing mostly round in overall shape?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f631",
+   "text": "Is the drawing shown with a domed top?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f541",
+   "text": "Is the drawing drawn as a flat front view?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f474",
+   "text": "Is the main subject of the drawing a thing found in a kitchen?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f253",
+   "text": "Does the drawing visibly include a wing?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f503",
+   "text": "Is the drawing approximately square in overall proportions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f586",
+   "text": "Is the drawing shown with a large head and small body?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f731",
+   "text": "Does the drawing contain at least 2 circles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f456",
+   "text": "Is the main subject of the drawing a geometric shape?",
+   "group": "object",
+   "surprising": false
+  },
+  {
+   "id": "f587",
+   "text": "Is the drawing shown with a long tail?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f740",
+   "text": "Does the drawing contain at least 2 pointed corners?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f605",
+   "text": "Is the drawing shown with a central divider?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f694",
+   "text": "Does the drawing contain at least 1 protruding parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f727",
+   "text": "Does the drawing contain at least 1 curved edges?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f536",
+   "text": "Is the drawing drawn with messy overlapping lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f254",
+   "text": "Does the drawing visibly include a handle?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f712",
+   "text": "Does the drawing contain at least 1 short marks?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f747",
+   "text": "Does the drawing contain at least 2 horizontal layers?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f702",
+   "text": "Does the drawing contain at least 1 peaks?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f774",
+   "text": "Does the drawing contain at least 2 faces?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f675",
+   "text": "Is the drawing shown with a detached small part?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f767",
+   "text": "Does the drawing contain at least 2 open ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f743",
+   "text": "Does the drawing contain at least 2 separate objects?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f377",
+   "text": "Does the drawing visibly include a pole?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f669",
+   "text": "Is the drawing shown with one object inside another?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f722",
+   "text": "Does the drawing contain at least 1 stripes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f608",
+   "text": "Is the drawing shown with a face in profile?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f748",
+   "text": "Does the drawing contain at least 2 holes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f515",
+   "text": "Is the drawing made mostly of diagonal lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f495",
+   "text": "Is the main subject of the drawing a object that produces sound?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f697",
+   "text": "Does the drawing contain at least 1 horizontal layers?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f473",
+   "text": "Is the main subject of the drawing a thing found in a city?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f324",
+   "text": "Does the drawing visibly include a base?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f666",
+   "text": "Is the drawing shown with roughly equal height and width?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f602",
+   "text": "Is the drawing shown with a straight handle?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f604",
+   "text": "Is the drawing shown with three distinct sections?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f640",
+   "text": "Is the drawing shown with a curved spine?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f356",
+   "text": "Does the drawing visibly include a hull?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f760",
+   "text": "Does the drawing contain at least 2 visible petals?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f387",
+   "text": "Does the drawing visibly include a spot?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f775",
+   "text": "Does the drawing contain at least 2 rounded ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f494",
+   "text": "Is the main subject of the drawing a object that can float?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f714",
+   "text": "Does the drawing contain at least 1 dark regions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f628",
+   "text": "Is the drawing shown with a circular base?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f260",
+   "text": "Does the drawing visibly include a ear?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f428",
+   "text": "Is the main subject of the drawing a plant?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f761",
+   "text": "Does the drawing contain at least 2 visible fingers?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f797",
+   "text": "Does the drawing contain at least 3 horizontal layers?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f517",
+   "text": "Is the drawing made mostly of vertical lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f481",
+   "text": "Is the main subject of the drawing a thing made of wood?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f584",
+   "text": "Is the drawing shown with a narrow neck and wide base?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f754",
+   "text": "Does the drawing contain at least 2 sharp points?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f764",
+   "text": "Does the drawing contain at least 2 dark regions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f723",
+   "text": "Does the drawing contain at least 1 spots?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f725",
+   "text": "Does the drawing contain at least 1 rounded ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f651",
+   "text": "Is the drawing shown with a rectangular body?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f613",
+   "text": "Is the drawing shown with one eye?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f498",
+   "text": "Is the main subject of the drawing a object that opens and closes?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f417",
+   "text": "Is the main subject of the drawing a wild animal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f755",
+   "text": "Does the drawing contain at least 2 visible eyes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f701",
+   "text": "Does the drawing contain at least 1 spokes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f516",
+   "text": "Is the drawing made mostly of horizontal lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f769",
+   "text": "Does the drawing contain at least 2 zigzags?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f480",
+   "text": "Is the main subject of the drawing a thing used in a sport?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f700",
+   "text": "Does the drawing contain at least 1 rays?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f588",
+   "text": "Is the drawing shown with short legs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f656",
+   "text": "Is the drawing shown with tiny dot eyes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f733",
+   "text": "Does the drawing contain at least 2 triangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f355",
+   "text": "Does the drawing visibly include a mast?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f421",
+   "text": "Is the main subject of the drawing a fruit?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f717",
+   "text": "Does the drawing contain at least 1 open ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f439",
+   "text": "Is the main subject of the drawing a tool?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f709",
+   "text": "Does the drawing contain at least 1 visible leaves?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f471",
+   "text": "Is the main subject of the drawing a thing found at a beach?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f593",
+   "text": "Is the drawing shown with an open top?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f793",
+   "text": "Does the drawing contain at least 3 separate objects?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f721",
+   "text": "Does the drawing contain at least 1 handles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f270",
+   "text": "Does the drawing visibly include a fin?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f363",
+   "text": "Does the drawing visibly include a tire?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f623",
+   "text": "Is the drawing shown with broken outlines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f261",
+   "text": "Does the drawing visibly include a nose?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f753",
+   "text": "Does the drawing contain at least 2 bumps?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f736",
+   "text": "Does the drawing contain at least 2 dots?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f648",
+   "text": "Is the drawing shown with a T-shaped structure?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f525",
+   "text": "Is the drawing drawn with empty space inside the main outline?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f262",
+   "text": "Does the drawing visibly include a mouth?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f710",
+   "text": "Does the drawing contain at least 1 visible petals?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f704",
+   "text": "Does the drawing contain at least 1 sharp points?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f397",
+   "text": "Does the drawing visibly include a seam?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f798",
+   "text": "Does the drawing contain at least 3 holes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f603",
+   "text": "Is the drawing shown with two distinct halves?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f638",
+   "text": "Is the drawing shown with a jagged silhouette?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f641",
+   "text": "Is the drawing shown with a straight spine?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f589",
+   "text": "Is the drawing shown with long legs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f539",
+   "text": "Is the drawing drawn with exaggerated proportions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f779",
+   "text": "Does the drawing contain at least 2 outer parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f386",
+   "text": "Does the drawing visibly include a stripe?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f598",
+   "text": "Is the drawing shown with sharp corners?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f519",
+   "text": "Is the drawing drawn with disconnected line segments?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f616",
+   "text": "Is the drawing shown with a pair of wings?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f415",
+   "text": "Is the main subject of the drawing a pet?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f497",
+   "text": "Is the main subject of the drawing a object that stores something?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f291",
+   "text": "Does the drawing visibly include a trunk?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f548",
+   "text": "Is the drawing pointing down?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f621",
+   "text": "Is the drawing shown with loose ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f703",
+   "text": "Does the drawing contain at least 1 bumps?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f759",
+   "text": "Does the drawing contain at least 2 visible leaves?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f513",
+   "text": "Is the drawing made only of straight lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f446",
+   "text": "Is the main subject of the drawing a sports equipment?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f782",
+   "text": "Does the drawing contain at least 3 ovals?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f506",
+   "text": "Is the drawing rectangular in overall shape?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f107",
+   "text": "Does the drawing look like a face?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f457",
+   "text": "Is the main subject of the drawing a symbol?",
+   "group": "object",
+   "surprising": false
+  },
+  {
+   "id": "f649",
+   "text": "Is the drawing shown with an X-shaped crossing?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f332",
+   "text": "Does the drawing visibly include a blade?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f636",
+   "text": "Is the drawing shown with a single peak?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f711",
+   "text": "Does the drawing contain at least 1 visible fingers?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f280",
+   "text": "Does the drawing visibly include a foot?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f413",
+   "text": "Is the main subject of the drawing a sea animal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f443",
+   "text": "Is the main subject of the drawing a aircraft?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f418",
+   "text": "Is the main subject of the drawing a flying creature?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f609",
+   "text": "Is the drawing shown with an expression?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f328",
+   "text": "Does the drawing visibly include a table leg?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f435",
+   "text": "Is the main subject of the drawing a container?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f647",
+   "text": "Is the drawing shown with an L-shaped structure?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f778",
+   "text": "Does the drawing contain at least 2 central parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f601",
+   "text": "Is the drawing shown with a curved handle?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f327",
+   "text": "Does the drawing visibly include a backrest?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f323",
+   "text": "Does the drawing visibly include a rim?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f637",
+   "text": "Is the drawing shown with a visible stem and leaves?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f416",
+   "text": "Is the main subject of the drawing a farm animal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f679",
+   "text": "Is the drawing shown with several curved bands?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f562",
+   "text": "Is the drawing recognizable from its outline alone?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f596",
+   "text": "Is the drawing shown with rounded ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f632",
+   "text": "Is the drawing shown with a pointed roof?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f278",
+   "text": "Does the drawing visibly include a arm?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f718",
+   "text": "Does the drawing contain at least 1 spirals?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f490",
+   "text": "Is the main subject of the drawing a very large real-world object?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f699",
+   "text": "Does the drawing contain at least 1 branches?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f671",
+   "text": "Is the drawing shown with an object resting on a surface?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f629",
+   "text": "Is the drawing shown with a sloping roof?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f444",
+   "text": "Is the main subject of the drawing a watercraft?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f630",
+   "text": "Is the drawing shown with a flat roof?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f447",
+   "text": "Is the main subject of the drawing a toy?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f426",
+   "text": "Is the main subject of the drawing a snack?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f734",
+   "text": "Does the drawing contain at least 2 rectangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f652",
+   "text": "Is the drawing shown with a triangular body?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f668",
+   "text": "Is the drawing shown with objects side by side?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f518",
+   "text": "Is the drawing drawn with a continuous outline?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f644",
+   "text": "Is the drawing shown with a bowl-shaped bottom?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f521",
+   "text": "Is the drawing drawn with one central object?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f579",
+   "text": "Is the drawing shown with branching lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f463",
+   "text": "Is the main subject of the drawing a construction equipment?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f433",
+   "text": "Is the main subject of the drawing a furniture?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f412",
+   "text": "Is the main subject of the drawing a insect?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f120",
+   "text": "Does the drawing look like a flower?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f505",
+   "text": "Is the drawing triangular in overall shape?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f578",
+   "text": "Is the drawing shown with radial lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f193",
+   "text": "Does the drawing look like a mushroom?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f070",
+   "text": "Does the drawing look like a circle?",
+   "group": "object",
+   "surprising": false
+  },
+  {
+   "id": "f289",
+   "text": "Does the drawing visibly include a whisker?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f633",
+   "text": "Is the drawing shown with radiating rays?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f322",
+   "text": "Does the drawing visibly include a spout?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f783",
+   "text": "Does the drawing contain at least 3 triangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f488",
+   "text": "Is the main subject of the drawing a wearable thing?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f268",
+   "text": "Does the drawing visibly include a antenna?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f582",
+   "text": "Is the drawing shown with a fan pattern?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f336",
+   "text": "Does the drawing visibly include a coil?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f455",
+   "text": "Is the main subject of the drawing a fantasy creature?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f680",
+   "text": "Is the drawing shown with a single curved band?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f442",
+   "text": "Is the main subject of the drawing a road vehicle?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f321",
+   "text": "Does the drawing visibly include a cap?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f354",
+   "text": "Does the drawing visibly include a sail?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f657",
+   "text": "Is the drawing shown with pupils inside eyes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f559",
+   "text": "Is the drawing touching all four sides of its bounding rectangle?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f419",
+   "text": "Is the main subject of the drawing a swimming creature?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f713",
+   "text": "Does the drawing contain at least 1 long lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f619",
+   "text": "Is the drawing shown with stacked layers?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f320",
+   "text": "Does the drawing visibly include a lid?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f171",
+   "text": "Does the drawing look like a line?",
+   "group": "object",
+   "surprising": false
+  },
+  {
+   "id": "f568",
+   "text": "Is the drawing shown with a reflection?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f269",
+   "text": "Does the drawing visibly include a beak?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f520",
+   "text": "Is the drawing drawn with several separate objects?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f491",
+   "text": "Is the main subject of the drawing a very small real-world object?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f773",
+   "text": "Does the drawing contain at least 2 spots?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f469",
+   "text": "Is the main subject of the drawing a thing found in a classroom?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f333",
+   "text": "Does the drawing visibly include a hook?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f452",
+   "text": "Is the main subject of the drawing a celestial object?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f599",
+   "text": "Is the drawing shown with scalloped edges?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f244",
+   "text": "Does the drawing look like a sailboat?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f285",
+   "text": "Does the drawing visibly include a smile?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f453",
+   "text": "Is the main subject of the drawing a human body part?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f467",
+   "text": "Is the main subject of the drawing a travel item?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f511",
+   "text": "Is the drawing crescent shaped?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f264",
+   "text": "Does the drawing visibly include a claw?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f550",
+   "text": "Is the drawing leaning right?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f646",
+   "text": "Is the drawing shown with an S-shaped curve?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f300",
+   "text": "Does the drawing visibly include a flower?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f389",
+   "text": "Does the drawing visibly include a cross?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f499",
+   "text": "Is the drawing mostly symmetric from left to right?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f478",
+   "text": "Is the main subject of the drawing a thing used for playing music?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f338",
+   "text": "Does the drawing visibly include a joint?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f534",
+   "text": "Is the drawing drawn with wobbly lines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f359",
+   "text": "Does the drawing visibly include a rotor?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f576",
+   "text": "Is the drawing shown with overlapping circles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f182",
+   "text": "Does the drawing look like a microphone?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f659",
+   "text": "Is the drawing shown with interlocking parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f574",
+   "text": "Is the drawing shown with concentric outlines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f496",
+   "text": "Is the main subject of the drawing a object that emits light?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f645",
+   "text": "Is the drawing shown with a U-shaped outline?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f402",
+   "text": "Does the drawing visibly include a layer?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f573",
+   "text": "Is the drawing shown with a zigzag texture?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f543",
+   "text": "Is the drawing drawn from above?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f728",
+   "text": "Does the drawing contain at least 1 central parts?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f600",
+   "text": "Is the drawing shown with a serrated edge?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f326",
+   "text": "Does the drawing visibly include a seat?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f610",
+   "text": "Is the drawing shown with its mouth open?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f685",
+   "text": "Does the drawing contain at least 1 squares?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f188",
+   "text": "Does the drawing look like a mountain?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f067",
+   "text": "Does the drawing look like a chair?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f451",
+   "text": "Is the main subject of the drawing a weather phenomenon?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f287",
+   "text": "Does the drawing visibly include a eyebrow?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f654",
+   "text": "Is the drawing shown with a rectangular head?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f434",
+   "text": "Is the main subject of the drawing a kitchen utensil?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f257",
+   "text": "Does the drawing visibly include a roof?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f265",
+   "text": "Does the drawing visibly include a paw?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f302",
+   "text": "Does the drawing visibly include a mountain peak?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f141",
+   "text": "Does the drawing look like a helicopter?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f165",
+   "text": "Does the drawing look like a leaf?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f013",
+   "text": "Does the drawing look like a banana?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f275",
+   "text": "Does the drawing visibly include a finger?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f462",
+   "text": "Is the main subject of the drawing a garden item?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f358",
+   "text": "Does the drawing visibly include a propeller?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f292",
+   "text": "Does the drawing visibly include a branch?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f594",
+   "text": "Is the drawing shown with a closed lid?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f175",
+   "text": "Does the drawing look like a lollipop?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f464",
+   "text": "Is the main subject of the drawing a communication device?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f458",
+   "text": "Is the main subject of the drawing a piece of stationery?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f115",
+   "text": "Does the drawing look like a fish?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f784",
+   "text": "Does the drawing contain at least 3 rectangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f230",
+   "text": "Does the drawing look like a potato?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f781",
+   "text": "Does the drawing contain at least 3 circles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f533",
+   "text": "Is the drawing drawn with jagged edges?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f625",
+   "text": "Is the drawing shown with isolated dots?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f583",
+   "text": "Is the drawing shown with a spiral center?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f004",
+   "text": "Does the drawing look like a angel?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f339",
+   "text": "Does the drawing visibly include a tube?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f437",
+   "text": "Is the main subject of the drawing a footwear?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f304",
+   "text": "Does the drawing visibly include a sun ray?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f622",
+   "text": "Is the drawing shown with a knot?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f274",
+   "text": "Does the drawing visibly include a hair?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f771",
+   "text": "Does the drawing contain at least 2 handles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f167",
+   "text": "Does the drawing look like a light bulb?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f136",
+   "text": "Does the drawing look like a hand?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f571",
+   "text": "Is the drawing shown with striped texture?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f001",
+   "text": "Does the drawing look like a airplane?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f233",
+   "text": "Does the drawing look like a rabbit?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f081",
+   "text": "Does the drawing look like a crab?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f277",
+   "text": "Does the drawing visibly include a toe?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f228",
+   "text": "Does the drawing look like a popsicle?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f512",
+   "text": "Is the drawing spiral shaped?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f466",
+   "text": "Is the main subject of the drawing a cleaning equipment?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f423",
+   "text": "Is the main subject of the drawing a dessert?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f597",
+   "text": "Is the drawing shown with blunt ends?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f026",
+   "text": "Does the drawing look like a bee?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f475",
+   "text": "Is the main subject of the drawing a thing found in a bedroom?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f059",
+   "text": "Does the drawing look like a canoe?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f708",
+   "text": "Does the drawing contain at least 1 visible windows?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f307",
+   "text": "Does the drawing visibly include a wave?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f178",
+   "text": "Does the drawing look like a marker?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f454",
+   "text": "Is the main subject of the drawing a person?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f508",
+   "text": "Is the drawing star shaped?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f103",
+   "text": "Does the drawing look like a envelope?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f041",
+   "text": "Does the drawing look like a bread?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f551",
+   "text": "Is the drawing upside down?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f135",
+   "text": "Does the drawing look like a hammer?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f624",
+   "text": "Is the drawing shown with deliberate repeated outlines?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f615",
+   "text": "Is the drawing shown with both feet on the ground?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f031",
+   "text": "Does the drawing look like a bird?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f148",
+   "text": "Does the drawing look like a hot air balloon?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f695",
+   "text": "Does the drawing contain at least 1 symmetrical pairs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f786",
+   "text": "Does the drawing contain at least 3 dots?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f099",
+   "text": "Does the drawing look like a dumbbell?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f564",
+   "text": "Is the drawing shown in motion?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f658",
+   "text": "Is the drawing shown with fingers spread apart?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f468",
+   "text": "Is the main subject of the drawing a decorative object?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f549",
+   "text": "Is the drawing leaning left?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f073",
+   "text": "Does the drawing look like a cloud?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f465",
+   "text": "Is the main subject of the drawing a lighting device?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f185",
+   "text": "Does the drawing look like a moon?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f379",
+   "text": "Does the drawing visibly include a stair?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f166",
+   "text": "Does the drawing look like a leg?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f200",
+   "text": "Does the drawing look like a onion?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f385",
+   "text": "Does the drawing visibly include a ring?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f060",
+   "text": "Does the drawing look like a car?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f133",
+   "text": "Does the drawing look like a guitar?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f168",
+   "text": "Does the drawing look like a lighter?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f378",
+   "text": "Does the drawing visibly include a ladder rung?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f399",
+   "text": "Does the drawing visibly include a topping?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f163",
+   "text": "Does the drawing look like a lantern?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f392",
+   "text": "Does the drawing visibly include a halo?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f008",
+   "text": "Does the drawing look like a apple?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f310",
+   "text": "Does the drawing visibly include a string?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f422",
+   "text": "Is the main subject of the drawing a vegetable?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f393",
+   "text": "Does the drawing visibly include a bow?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f138",
+   "text": "Does the drawing look like a hat?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f479",
+   "text": "Is the main subject of the drawing a thing used for writing?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f532",
+   "text": "Is the drawing drawn with smooth curves?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f213",
+   "text": "Does the drawing look like a pear?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f634",
+   "text": "Is the drawing shown with a curved horizon?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f098",
+   "text": "Does the drawing look like a duck?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f340",
+   "text": "Does the drawing visibly include a pipe?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f317",
+   "text": "Does the drawing visibly include a strap?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f611",
+   "text": "Is the drawing shown with teeth visible?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f220",
+   "text": "Does the drawing look like a pig?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f243",
+   "text": "Does the drawing look like a rollerskates?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f063",
+   "text": "Does the drawing look like a cat?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f212",
+   "text": "Does the drawing look like a peanut?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f255",
+   "text": "Does the drawing visibly include a window?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f020",
+   "text": "Does the drawing look like a bat?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f181",
+   "text": "Does the drawing look like a mermaid?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f051",
+   "text": "Does the drawing look like a cake?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f139",
+   "text": "Does the drawing look like a headphones?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f191",
+   "text": "Does the drawing look like a mouth?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f303",
+   "text": "Does the drawing visibly include a cloud?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f119",
+   "text": "Does the drawing look like a floor lamp?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f531",
+   "text": "Is the drawing drawn with few long strokes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f290",
+   "text": "Does the drawing visibly include a tongue?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f427",
+   "text": "Is the main subject of the drawing a meal?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f127",
+   "text": "Does the drawing look like a garden hose?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f758",
+   "text": "Does the drawing contain at least 2 visible windows?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f155",
+   "text": "Does the drawing look like a ice cream?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f407",
+   "text": "Does the drawing visibly include a bubble?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f093",
+   "text": "Does the drawing look like a door?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f325",
+   "text": "Does the drawing visibly include a pedestal?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f078",
+   "text": "Does the drawing look like a cooler?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f237",
+   "text": "Does the drawing look like a rainbow?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f429",
+   "text": "Is the main subject of the drawing a tree?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f146",
+   "text": "Does the drawing look like a horse?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f581",
+   "text": "Is the drawing shown with a ladder pattern?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f642",
+   "text": "Is the drawing shown with a ring around it?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f037",
+   "text": "Does the drawing look like a bottlecap?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f267",
+   "text": "Does the drawing visibly include a horn?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f242",
+   "text": "Does the drawing look like a roller coaster?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f121",
+   "text": "Does the drawing look like a flying saucer?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f655",
+   "text": "Is the drawing shown with large round eyes?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f263",
+   "text": "Does the drawing visibly include a tooth?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f373",
+   "text": "Does the drawing visibly include a ball?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f400",
+   "text": "Does the drawing visibly include a crust?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f192",
+   "text": "Does the drawing look like a mug?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f449",
+   "text": "Is the main subject of the drawing a appliance?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f256",
+   "text": "Does the drawing visibly include a door?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f245",
+   "text": "Does the drawing look like a sandwich?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f500",
+   "text": "Is the drawing mostly symmetric from top to bottom?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f028",
+   "text": "Does the drawing look like a bench?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f510",
+   "text": "Is the drawing cross shaped?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f159",
+   "text": "Does the drawing look like a key?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f606",
+   "text": "Is the drawing shown with uneven proportions?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f046",
+   "text": "Does the drawing look like a bulldozer?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f090",
+   "text": "Does the drawing look like a dog?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f011",
+   "text": "Does the drawing look like a axe?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f174",
+   "text": "Does the drawing look like a lobster?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f677",
+   "text": "Is the drawing shown with a pattern of triangles?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f311",
+   "text": "Does the drawing visibly include a wire?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f204",
+   "text": "Does the drawing look like a paint can?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f352",
+   "text": "Does the drawing visibly include a guitar string?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f364",
+   "text": "Does the drawing visibly include a pedal?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f735",
+   "text": "Does the drawing contain at least 2 squares?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f360",
+   "text": "Does the drawing visibly include a cockpit?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f557",
+   "text": "Is the drawing concentrated near the top?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f079",
+   "text": "Does the drawing look like a couch?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f100",
+   "text": "Does the drawing look like a ear?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f196",
+   "text": "Does the drawing look like a nose?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f745",
+   "text": "Does the drawing contain at least 2 symmetrical pairs?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f009",
+   "text": "Does the drawing look like a arm?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f054",
+   "text": "Does the drawing look like a camel?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f266",
+   "text": "Does the drawing visibly include a hoof?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f485",
+   "text": "Is the main subject of the drawing a thing made of plastic?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f077",
+   "text": "Does the drawing look like a cookie?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f042",
+   "text": "Does the drawing look like a bridge?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f232",
+   "text": "Does the drawing look like a purse?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f089",
+   "text": "Does the drawing look like a diving board?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f366",
+   "text": "Does the drawing visibly include a rail?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f151",
+   "text": "Does the drawing look like a hourglass?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f006",
+   "text": "Does the drawing look like a ant?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f189",
+   "text": "Does the drawing look like a mouse?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f298",
+   "text": "Does the drawing visibly include a seed?",
+   "group": "part",
+   "surprising": false
+  },
+  {
+   "id": "f039",
+   "text": "Does the drawing look like a bracelet?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f209",
+   "text": "Does the drawing look like a parachute?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f662",
+   "text": "Is the drawing shown with a heavy dark center?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f660",
+   "text": "Is the drawing shown with visibly unequal halves?",
+   "group": "geometry",
+   "surprising": false
+  },
+  {
+   "id": "f084",
+   "text": "Does the drawing look like a crown?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f162",
+   "text": "Does the drawing look like a ladder?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f414",
+   "text": "Is the main subject of the drawing a reptile?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f203",
+   "text": "Does the drawing look like a paintbrush?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f158",
+   "text": "Does the drawing look like a kangaroo?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f029",
+   "text": "Does the drawing look like a bicycle?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f108",
+   "text": "Does the drawing look like a fan?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "f018",
+   "text": "Does the drawing look like a basket?",
+   "group": "object",
+   "surprising": true
+  },
+  {
+   "id": "x01",
+   "text": "Does the drawing look like something you could eat?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x02",
+   "text": "Does the drawing look like it would taste sweet?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x03",
+   "text": "Does the drawing look like it would make a loud noise?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x04",
+   "text": "Does the drawing look like it could swim?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x05",
+   "text": "Does the drawing look like it would float on water?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x06",
+   "text": "Does the drawing look like something you would find in a kitchen?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x07",
+   "text": "Does the drawing look like something you would wear?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x08",
+   "text": "Does the drawing look like a toy?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x09",
+   "text": "Does the drawing look friendly?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x10",
+   "text": "Does the drawing look angry?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x11",
+   "text": "Does the drawing look like it is moving fast?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x12",
+   "text": "Does the drawing look heavy?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x13",
+   "text": "Does the drawing look soft?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x14",
+   "text": "Does the drawing look like it would be cold to touch?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x15",
+   "text": "Does the drawing look like something from the ocean?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x16",
+   "text": "Does the drawing look like something from space?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x17",
+   "text": "Does the drawing look like a plant?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x18",
+   "text": "Does the drawing look like a musical instrument?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x19",
+   "text": "Does the drawing look like a piece of furniture?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x20",
+   "text": "Does the drawing look like a vehicle?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x21",
+   "text": "Does the drawing look like a bug or insect?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x22",
+   "text": "Does the drawing look like jewelry?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x23",
+   "text": "Does the drawing look like a weapon?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x24",
+   "text": "Does the drawing look like a tool?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x25",
+   "text": "Does the drawing look old-fashioned?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x26",
+   "text": "Does the drawing look like something a child would draw?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x27",
+   "text": "Does the drawing look like it belongs in a museum?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x28",
+   "text": "Does the drawing look like a piece of candy?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x29",
+   "text": "Does the drawing look like it could be a monster?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x30",
+   "text": "Does the drawing look like a building?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x31",
+   "text": "Does the drawing look like a road sign?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x32",
+   "text": "Does the drawing look like a sports ball?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x33",
+   "text": "Does the drawing look like it is smiling?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x34",
+   "text": "Does the drawing look expensive?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x35",
+   "text": "Does the drawing look dangerous?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x36",
+   "text": "Does the drawing look like it would be fun to play with?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x37",
+   "text": "Does the drawing look like it would smell nice?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x38",
+   "text": "Does the drawing look like it is asleep?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x39",
+   "text": "Does the drawing look like it lives in a forest?",
+   "group": "extra",
+   "surprising": true
+  },
+  {
+   "id": "x40",
+   "text": "Does the drawing look like it is from the future?",
+   "group": "extra",
+   "surprising": true
+  }
+ ]
+}

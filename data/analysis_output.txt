@@ -1,0 +1,97 @@
+pixels {'upright': 1, 'rot180': 1, 'rot90': 1434, 'rot37': 667, 'inverted_rot45': 952, 'mouse_sketch': 1379, 'blurry_rot20': 297}
+everything_all_540 {'upright': 1, 'rot180': 1, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1, 'blurry_rot20': 29}
+everything_surprising_204 {'upright': 1, 'rot180': 1, 'rot90': 2, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1, 'blurry_rot20': 654}
+everything_extras_40 {'upright': 1, 'rot180': 1, 'rot90': 4, 'rot37': 3, 'inverted_rot45': 3, 'mouse_sketch': 1, 'blurry_rot20': 201}
+
+fair all: first k where all four held-out find it = None, stays found from k = None
+   {'k': 1, 'rot90': 100, 'rot37': 100, 'inverted_rot45': 79, 'mouse_sketch': 100}
+   {'k': 2, 'rot90': 136, 'rot37': 136, 'inverted_rot45': 237, 'mouse_sketch': 149}
+   {'k': 3, 'rot90': 12, 'rot37': 13, 'inverted_rot45': 219, 'mouse_sketch': 12}
+   {'k': 4, 'rot90': 2, 'rot37': 2, 'inverted_rot45': 58, 'mouse_sketch': 2}
+   {'k': 5, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 25, 'mouse_sketch': 1}
+   {'k': 6, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 18, 'mouse_sketch': 1}
+   {'k': 7, 'rot90': 11, 'rot37': 1, 'inverted_rot45': 15, 'mouse_sketch': 1}
+   {'k': 8, 'rot90': 5, 'rot37': 1, 'inverted_rot45': 9, 'mouse_sketch': 1}
+   {'k': 9, 'rot90': 6, 'rot37': 1, 'inverted_rot45': 7, 'mouse_sketch': 1}
+   {'k': 10, 'rot90': 5, 'rot37': 1, 'inverted_rot45': 6, 'mouse_sketch': 1}
+   {'k': 11, 'rot90': 5, 'rot37': 1, 'inverted_rot45': 5, 'mouse_sketch': 1}
+   {'k': 12, 'rot90': 5, 'rot37': 1, 'inverted_rot45': 4, 'mouse_sketch': 1}
+   {'k': 20, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 4, 'mouse_sketch': 1}
+   {'k': 30, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 40, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 50, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 60, 'rot90': 2, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 70, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 80, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 90, 'rot90': 3, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 100, 'rot90': 2, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 110, 'rot90': 2, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 120, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+ random sets, share where all four find it: {'5': 0.0075, '10': 0.049, '20': 0.114, '40': 0.284, '80': 0.4245}
+ floor (knows the answer): 2 questions, margin 0.0004 {'upright': 1, 'rot180': 1, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1, 'blurry_rot20': 24}
+     Does the drawing contain at least 3 parallel lines? | refs [0.96, 0.97, 0.97, 0.97] | logo 0.96 | wall median 0.05
+     Does the drawing contain at least 2 parallel lines? | refs [0.97, 0.98, 0.99, 0.98] | logo 0.98 | wall median 0.13
+ floor with margin >= 0.02: 4 0.0263
+ floor found on three references, tested on the fourth: {'rot90': {'k': 4, 'held_out_rank': 1}, 'rot37': {'k': 4, 'held_out_rank': 1}, 'inverted_rot45': {'k': 3, 'held_out_rank': 1}, 'mouse_sketch': {'k': 4, 'held_out_rank': 1}}
+
+fair surprising: first k where all four held-out find it = 99, stays found from k = None
+   {'k': 1, 'rot90': 232, 'rot37': 232, 'inverted_rot45': 232, 'mouse_sketch': 232}
+   {'k': 2, 'rot90': 152, 'rot37': 164, 'inverted_rot45': 199, 'mouse_sketch': 174}
+   {'k': 3, 'rot90': 109, 'rot37': 129, 'inverted_rot45': 136, 'mouse_sketch': 100}
+   {'k': 4, 'rot90': 67, 'rot37': 99, 'inverted_rot45': 91, 'mouse_sketch': 78}
+   {'k': 5, 'rot90': 37, 'rot37': 53, 'inverted_rot45': 52, 'mouse_sketch': 50}
+   {'k': 6, 'rot90': 26, 'rot37': 44, 'inverted_rot45': 40, 'mouse_sketch': 31}
+   {'k': 7, 'rot90': 20, 'rot37': 38, 'inverted_rot45': 28, 'mouse_sketch': 17}
+   {'k': 8, 'rot90': 17, 'rot37': 33, 'inverted_rot45': 7, 'mouse_sketch': 11}
+   {'k': 9, 'rot90': 4, 'rot37': 30, 'inverted_rot45': 8, 'mouse_sketch': 10}
+   {'k': 10, 'rot90': 4, 'rot37': 24, 'inverted_rot45': 7, 'mouse_sketch': 9}
+   {'k': 11, 'rot90': 4, 'rot37': 13, 'inverted_rot45': 6, 'mouse_sketch': 9}
+   {'k': 12, 'rot90': 3, 'rot37': 10, 'inverted_rot45': 5, 'mouse_sketch': 9}
+   {'k': 20, 'rot90': 2, 'rot37': 6, 'inverted_rot45': 2, 'mouse_sketch': 5}
+   {'k': 30, 'rot90': 2, 'rot37': 3, 'inverted_rot45': 2, 'mouse_sketch': 5}
+   {'k': 40, 'rot90': 2, 'rot37': 3, 'inverted_rot45': 2, 'mouse_sketch': 3}
+   {'k': 50, 'rot90': 1, 'rot37': 3, 'inverted_rot45': 1, 'mouse_sketch': 2}
+   {'k': 60, 'rot90': 1, 'rot37': 3, 'inverted_rot45': 4, 'mouse_sketch': 1}
+   {'k': 70, 'rot90': 1, 'rot37': 2, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 80, 'rot90': 1, 'rot37': 2, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 90, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+   {'k': 99, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 100, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 101, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 102, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 103, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 104, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 105, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1}
+   {'k': 110, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 2, 'mouse_sketch': 1}
+ random sets, share where all four find it: {'5': 0.0, '10': 0.008, '20': 0.0355, '40': 0.109, '80': 0.244}
+ floor (knows the answer): 4 questions, margin 0.0022 {'upright': 4, 'rot180': 2, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1, 'blurry_rot20': 102}
+     Is the main subject of the drawing a swimming creature? | refs [0.04, 0.04, 0.02, 0.03] | logo 0.03 | wall median 0.23
+     Is the main subject of the drawing a flying creature? | refs [0.04, 0.04, 0.02, 0.03] | logo 0.03 | wall median 0.16
+     Does the drawing look like it would float on water? | refs [0.23, 0.21, 0.2, 0.21] | logo 0.2 | wall median 0.42
+     Does the drawing look like a sports ball? | refs [0.04, 0.03, 0.02, 0.01] | logo 0.02 | wall median 0.13
+ floor with margin >= 0.02: 12 0.0652
+ floor found on three references, tested on the fourth: {'rot90': {'k': 6, 'held_out_rank': 1}, 'rot37': {'k': 10, 'held_out_rank': 1}, 'inverted_rot45': {'k': 8, 'held_out_rank': 1}, 'mouse_sketch': {'k': 8, 'held_out_rank': 1}}
+
+fair extras: first k where all four held-out find it = None, stays found from k = None
+   {'k': 1, 'rot90': 232, 'rot37': 232, 'inverted_rot45': 232, 'mouse_sketch': 232}
+   {'k': 2, 'rot90': 152, 'rot37': 164, 'inverted_rot45': 199, 'mouse_sketch': 174}
+   {'k': 3, 'rot90': 91, 'rot37': 129, 'inverted_rot45': 113, 'mouse_sketch': 100}
+   {'k': 4, 'rot90': 59, 'rot37': 86, 'inverted_rot45': 68, 'mouse_sketch': 58}
+   {'k': 5, 'rot90': 19, 'rot37': 61, 'inverted_rot45': 21, 'mouse_sketch': 31}
+   {'k': 6, 'rot90': 13, 'rot37': 34, 'inverted_rot45': 17, 'mouse_sketch': 25}
+   {'k': 7, 'rot90': 6, 'rot37': 22, 'inverted_rot45': 11, 'mouse_sketch': 20}
+   {'k': 8, 'rot90': 5, 'rot37': 16, 'inverted_rot45': 10, 'mouse_sketch': 17}
+   {'k': 9, 'rot90': 5, 'rot37': 16, 'inverted_rot45': 9, 'mouse_sketch': 15}
+   {'k': 10, 'rot90': 3, 'rot37': 16, 'inverted_rot45': 8, 'mouse_sketch': 14}
+   {'k': 11, 'rot90': 4, 'rot37': 14, 'inverted_rot45': 8, 'mouse_sketch': 11}
+   {'k': 12, 'rot90': 4, 'rot37': 13, 'inverted_rot45': 8, 'mouse_sketch': 10}
+   {'k': 20, 'rot90': 2, 'rot37': 6, 'inverted_rot45': 2, 'mouse_sketch': 6}
+ random sets, share where all four find it: {'5': 0.0045, '10': 0.018, '20': 0.078, '40': 0.0}
+ floor (knows the answer): 5 questions, margin 0.0016 {'upright': 1, 'rot180': 1, 'rot90': 1, 'rot37': 1, 'inverted_rot45': 1, 'mouse_sketch': 1, 'blurry_rot20': 35}
+     Does the drawing look like it lives in a forest? | refs [0.02, 0.02, 0.02, 0.03] | logo 0.03 | wall median 0.07
+     Does the drawing look like a plant? | refs [0.02, 0.02, 0.02, 0.03] | logo 0.04 | wall median 0.14
+     Does the drawing look like it would smell nice? | refs [0.09, 0.12, 0.1, 0.1] | logo 0.11 | wall median 0.33
+     Does the drawing look like it is smiling? | refs [0.03, 0.04, 0.06, 0.04] | logo 0.05 | wall median 0.17
+     Does the drawing look like a road sign? | refs [0.12, 0.11, 0.06, 0.05] | logo 0.09 | wall median 0.34
+ floor with margin >= 0.02: 8 0.0487
+ floor found on three references, tested on the fourth: {'rot90': {'k': 11, 'held_out_rank': 1}, 'rot37': {'k': 6, 'held_out_rank': 1}, 'inverted_rot45': {'k': 7, 'held_out_rank': 1}, 'mouse_sketch': {'k': 8, 'held_out_rank': 1}}

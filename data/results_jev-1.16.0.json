@@ -1,0 +1,3025 @@
+{
+ "model": "jev-1.16.0",
+ "symbols": 1451,
+ "logo_index": 945,
+ "logo_box": [
+  1176,
+  599,
+  21,
+  30
+ ],
+ "pixels": {
+  "upright": 1,
+  "rot180": 1,
+  "rot90": 1434,
+  "rot37": 667,
+  "inverted_rot45": 952,
+  "mouse_sketch": 1379,
+  "blurry_rot20": 297
+ },
+ "everything_all_540": {
+  "upright": [
+   1,
+   0.9546414670189255,
+   0.7230272807779937
+  ],
+  "rot180": [
+   1,
+   0.9127630605056966,
+   0.6808522950619577
+  ],
+  "rot90": [
+   1,
+   0.8103091600008161,
+   0.7176312011613803
+  ],
+  "rot37": [
+   1,
+   0.8909226637448212,
+   0.686592396744237
+  ],
+  "inverted_rot45": [
+   1,
+   0.7060764407991397,
+   0.5758607547889862
+  ],
+  "mouse_sketch": [
+   1,
+   0.6965920439645269,
+   0.5428462588167682
+  ],
+  "blurry_rot20": [
+   29,
+   0.46323054374385747,
+   0.6504832382154544
+  ]
+ },
+ "everything_surprising_204": {
+  "upright": [
+   1,
+   0.9033873455515423,
+   0.8164005932045344
+  ],
+  "rot180": [
+   1,
+   0.8787820512577071,
+   0.7463876793911739
+  ],
+  "rot90": [
+   2,
+   0.8405917042315428,
+   0.8435597880125084
+  ],
+  "rot37": [
+   1,
+   0.7685416751562466,
+   0.7354476208055495
+  ],
+  "inverted_rot45": [
+   2,
+   0.6567017872190675,
+   0.6658540219022646
+  ],
+  "mouse_sketch": [
+   1,
+   0.705856647497168,
+   0.557269330538582
+  ],
+  "blurry_rot20": [
+   654,
+   -5.849443242126728e-05,
+   0.6439549899802295
+  ]
+ },
+ "everything_extras_40": {
+  "upright": [
+   1,
+   0.8570328598197554,
+   0.8332763858101173
+  ],
+  "rot180": [
+   1,
+   0.850926591842433,
+   0.7820984246198206
+  ],
+  "rot90": [
+   4,
+   0.7925489622063414,
+   0.8782584043608106
+  ],
+  "rot37": [
+   3,
+   0.787874840577444,
+   0.8445529140892493
+  ],
+  "inverted_rot45": [
+   3,
+   0.6821075791088306,
+   0.7724233828071445
+  ],
+  "mouse_sketch": [
+   1,
+   0.7565242639441488,
+   0.6801606883335818
+  ],
+  "blurry_rot20": [
+   201,
+   0.2983736824577825,
+   0.6565046185960475
+  ]
+ },
+ "fair_all": {
+  "first_k_all_four": null,
+  "stable_k_all_four": null,
+  "curve": [
+   {
+    "k": 1,
+    "rot90": 100,
+    "rot37": 100,
+    "inverted_rot45": 79,
+    "mouse_sketch": 100
+   },
+   {
+    "k": 2,
+    "rot90": 136,
+    "rot37": 136,
+    "inverted_rot45": 237,
+    "mouse_sketch": 149
+   },
+   {
+    "k": 3,
+    "rot90": 12,
+    "rot37": 13,
+    "inverted_rot45": 219,
+    "mouse_sketch": 12
+   },
+   {
+    "k": 4,
+    "rot90": 2,
+    "rot37": 2,
+    "inverted_rot45": 58,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 5,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 25,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 6,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 18,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 7,
+    "rot90": 11,
+    "rot37": 1,
+    "inverted_rot45": 15,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 8,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 9,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 9,
+    "rot90": 6,
+    "rot37": 1,
+    "inverted_rot45": 7,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 10,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 6,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 11,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 5,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 12,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 13,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 14,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 15,
+    "rot90": 5,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 16,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 17,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 18,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 19,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 20,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 21,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 22,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 23,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 24,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 25,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 26,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 27,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 28,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 29,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 3,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 30,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 31,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 32,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 33,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 34,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 35,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 36,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 37,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 38,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 39,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 40,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 41,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 42,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 43,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 44,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 45,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 46,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 47,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 48,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 49,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 50,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 51,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 52,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 53,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 54,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 55,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 56,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 57,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 58,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 59,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 60,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 61,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 62,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 63,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 64,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 65,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 66,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 67,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 68,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 69,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 70,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 71,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 72,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 73,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 74,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 75,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 76,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 77,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 78,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 79,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 80,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 81,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 82,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 83,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 84,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 85,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 86,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 87,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 88,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 89,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 90,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 91,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 92,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 93,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 94,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 95,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 96,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 97,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 98,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 99,
+    "rot90": 3,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 100,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 101,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 102,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 103,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 104,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 105,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 106,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 107,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 108,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 109,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 110,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 111,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 112,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 113,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 114,
+    "rot90": 2,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 115,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 116,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 117,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 118,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 119,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 120,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   }
+  ],
+  "questions_for_held_out": {
+   "rot90": [
+    "f791",
+    "x13",
+    "f774",
+    "f727",
+    "f379",
+    "f784",
+    "f664",
+    "f724",
+    "f735",
+    "f651"
+   ],
+   "rot37": [
+    "f791",
+    "x13",
+    "f774",
+    "f727",
+    "f784",
+    "f724",
+    "f789",
+    "f720",
+    "f577",
+    "f598"
+   ],
+   "inverted_rot45": [
+    "f577",
+    "f791",
+    "x13",
+    "f774",
+    "f727",
+    "f769",
+    "f784",
+    "f724",
+    "f789",
+    "f720"
+   ],
+   "mouse_sketch": [
+    "f791",
+    "x13",
+    "f774",
+    "f727",
+    "f515",
+    "f784",
+    "f724",
+    "f720",
+    "f789",
+    "f577"
+   ]
+  }
+ },
+ "random_all": {
+  "5": 0.0075,
+  "10": 0.049,
+  "20": 0.114,
+  "40": 0.284,
+  "80": 0.4245
+ },
+ "floor_all": {
+  "k": 2,
+  "margin": 0.0004,
+  "questions": [
+   {
+    "id": "f791",
+    "text": "Does the drawing contain at least 3 parallel lines?",
+    "group": "geometry",
+    "rot90": 0.96,
+    "rot37": 0.97,
+    "inverted_rot45": 0.97,
+    "mouse_sketch": 0.97,
+    "wall_logo": 0.96,
+    "wall_median": 0.05
+   },
+   {
+    "id": "f741",
+    "text": "Does the drawing contain at least 2 parallel lines?",
+    "group": "geometry",
+    "rot90": 0.97,
+    "rot37": 0.98,
+    "inverted_rot45": 0.99,
+    "mouse_sketch": 0.98,
+    "wall_logo": 0.98,
+    "wall_median": 0.13
+   }
+  ],
+  "ranks": {
+   "upright": 1,
+   "rot180": 1,
+   "rot90": 1,
+   "rot37": 1,
+   "inverted_rot45": 1,
+   "mouse_sketch": 1,
+   "blurry_rot20": 24
+  }
+ },
+ "floor_margin02_all": {
+  "k": 4,
+  "margin": 0.0263,
+  "questions": [
+   {
+    "id": "f791",
+    "text": "Does the drawing contain at least 3 parallel lines?",
+    "group": "geometry",
+    "rot90": 0.96,
+    "rot37": 0.97,
+    "inverted_rot45": 0.97,
+    "mouse_sketch": 0.97,
+    "wall_logo": 0.96,
+    "wall_median": 0.05
+   },
+   {
+    "id": "f741",
+    "text": "Does the drawing contain at least 2 parallel lines?",
+    "group": "geometry",
+    "rot90": 0.97,
+    "rot37": 0.98,
+    "inverted_rot45": 0.99,
+    "mouse_sketch": 0.98,
+    "wall_logo": 0.98,
+    "wall_median": 0.13
+   },
+   {
+    "id": "f744",
+    "text": "Does the drawing contain at least 2 protruding parts?",
+    "group": "geometry",
+    "rot90": 0.72,
+    "rot37": 0.65,
+    "inverted_rot45": 0.83,
+    "mouse_sketch": 0.93,
+    "wall_logo": 0.68,
+    "wall_median": 0.53
+   },
+   {
+    "id": "f103",
+    "text": "Does the drawing look like a envelope?",
+    "group": "object",
+    "rot90": 0.05,
+    "rot37": 0.06,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.05,
+    "wall_logo": 0.05,
+    "wall_median": 0.04
+   }
+  ]
+ },
+ "fair_surprising": {
+  "first_k_all_four": 99,
+  "stable_k_all_four": null,
+  "curve": [
+   {
+    "k": 1,
+    "rot90": 232,
+    "rot37": 232,
+    "inverted_rot45": 232,
+    "mouse_sketch": 232
+   },
+   {
+    "k": 2,
+    "rot90": 152,
+    "rot37": 164,
+    "inverted_rot45": 199,
+    "mouse_sketch": 174
+   },
+   {
+    "k": 3,
+    "rot90": 109,
+    "rot37": 129,
+    "inverted_rot45": 136,
+    "mouse_sketch": 100
+   },
+   {
+    "k": 4,
+    "rot90": 67,
+    "rot37": 99,
+    "inverted_rot45": 91,
+    "mouse_sketch": 78
+   },
+   {
+    "k": 5,
+    "rot90": 37,
+    "rot37": 53,
+    "inverted_rot45": 52,
+    "mouse_sketch": 50
+   },
+   {
+    "k": 6,
+    "rot90": 26,
+    "rot37": 44,
+    "inverted_rot45": 40,
+    "mouse_sketch": 31
+   },
+   {
+    "k": 7,
+    "rot90": 20,
+    "rot37": 38,
+    "inverted_rot45": 28,
+    "mouse_sketch": 17
+   },
+   {
+    "k": 8,
+    "rot90": 17,
+    "rot37": 33,
+    "inverted_rot45": 7,
+    "mouse_sketch": 11
+   },
+   {
+    "k": 9,
+    "rot90": 4,
+    "rot37": 30,
+    "inverted_rot45": 8,
+    "mouse_sketch": 10
+   },
+   {
+    "k": 10,
+    "rot90": 4,
+    "rot37": 24,
+    "inverted_rot45": 7,
+    "mouse_sketch": 9
+   },
+   {
+    "k": 11,
+    "rot90": 4,
+    "rot37": 13,
+    "inverted_rot45": 6,
+    "mouse_sketch": 9
+   },
+   {
+    "k": 12,
+    "rot90": 3,
+    "rot37": 10,
+    "inverted_rot45": 5,
+    "mouse_sketch": 9
+   },
+   {
+    "k": 13,
+    "rot90": 3,
+    "rot37": 9,
+    "inverted_rot45": 5,
+    "mouse_sketch": 8
+   },
+   {
+    "k": 14,
+    "rot90": 3,
+    "rot37": 9,
+    "inverted_rot45": 4,
+    "mouse_sketch": 7
+   },
+   {
+    "k": 15,
+    "rot90": 3,
+    "rot37": 8,
+    "inverted_rot45": 4,
+    "mouse_sketch": 7
+   },
+   {
+    "k": 16,
+    "rot90": 3,
+    "rot37": 7,
+    "inverted_rot45": 4,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 17,
+    "rot90": 2,
+    "rot37": 7,
+    "inverted_rot45": 4,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 18,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 2,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 19,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 2,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 20,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 21,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 22,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 23,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 24,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 25,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 26,
+    "rot90": 2,
+    "rot37": 4,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 27,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 28,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 29,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 30,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 31,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 32,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 4
+   },
+   {
+    "k": 33,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 4
+   },
+   {
+    "k": 34,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 35,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 36,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 37,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 38,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 39,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 40,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 3
+   },
+   {
+    "k": 41,
+    "rot90": 2,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 42,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 43,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 44,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 45,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 46,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 47,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 48,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 49,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 2,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 50,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 51,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 52,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 53,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 54,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 55,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 2
+   },
+   {
+    "k": 56,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 57,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 58,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 59,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 60,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 61,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 62,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 63,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 64,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 65,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 66,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 4,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 67,
+    "rot90": 1,
+    "rot37": 3,
+    "inverted_rot45": 3,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 68,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 3,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 69,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 3,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 70,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 71,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 72,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 73,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 74,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 75,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 76,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 77,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 78,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 79,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 80,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 81,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 82,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 83,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 84,
+    "rot90": 1,
+    "rot37": 2,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 85,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 86,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 87,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 88,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 89,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 90,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 91,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 92,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 93,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 94,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 95,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 96,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 97,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 98,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 99,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 100,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 101,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 102,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 103,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 104,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 105,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 1,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 106,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 107,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 108,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 109,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 110,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 111,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 112,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 113,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 114,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 115,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   },
+   {
+    "k": 116,
+    "rot90": 1,
+    "rot37": 1,
+    "inverted_rot45": 2,
+    "mouse_sketch": 1
+   }
+  ],
+  "questions_for_held_out": {
+   "rot90": [
+    "x13",
+    "x02",
+    "f487",
+    "x28",
+    "f496",
+    "f421",
+    "f458",
+    "x16",
+    "x36",
+    "f423",
+    "x15",
+    "f413",
+    "f471",
+    "f422",
+    "f452",
+    "f077",
+    "f037",
+    "x14",
+    "f427",
+    "x29",
+    "f200",
+    "x05",
+    "x09",
+    "x04",
+    "f120",
+    "f494",
+    "f486",
+    "f220",
+    "x37",
+    "f451",
+    "f041",
+    "f081",
+    "x21",
+    "f008",
+    "f418",
+    "f107",
+    "f162",
+    "x31",
+    "x10",
+    "f429",
+    "f175",
+    "x11",
+    "x18",
+    "f121",
+    "f453",
+    "x39",
+    "f191",
+    "f051",
+    "f230",
+    "f414",
+    "f167",
+    "x33",
+    "f481",
+    "f185",
+    "x38",
+    "f108",
+    "f148",
+    "f472",
+    "f446",
+    "f165",
+    "f193",
+    "f209",
+    "x20",
+    "f127",
+    "f203",
+    "x06",
+    "x35",
+    "f133",
+    "f443",
+    "f115",
+    "f182",
+    "f465",
+    "f237",
+    "f181",
+    "f141",
+    "f168",
+    "f439",
+    "f060",
+    "f139",
+    "f454",
+    "f469",
+    "f136",
+    "f204",
+    "f434",
+    "f006",
+    "f100",
+    "f146",
+    "f213",
+    "x07",
+    "f073",
+    "f151",
+    "f467",
+    "f004",
+    "f232",
+    "f020",
+    "f029",
+    "f059",
+    "f013",
+    "f495"
+   ],
+   "rot37": [
+    "x13",
+    "x28",
+    "x02",
+    "f487",
+    "f496",
+    "x15",
+    "x16",
+    "f421",
+    "f423",
+    "f413",
+    "x36",
+    "f471",
+    "f422",
+    "f452",
+    "f077",
+    "x14",
+    "f427",
+    "x29",
+    "f200",
+    "f120",
+    "f037",
+    "x37",
+    "f494",
+    "f220",
+    "x05",
+    "f486",
+    "x21",
+    "x04",
+    "f041",
+    "f081",
+    "f008",
+    "f418",
+    "f042",
+    "x09",
+    "f107",
+    "x10",
+    "f429",
+    "x31",
+    "f175",
+    "f446",
+    "x18",
+    "f453",
+    "x39",
+    "f191",
+    "f451",
+    "f051",
+    "x38",
+    "f230",
+    "x11",
+    "f414",
+    "f495",
+    "f167",
+    "x33",
+    "f185",
+    "f108",
+    "f148",
+    "f472",
+    "f443",
+    "f181",
+    "f121",
+    "f193",
+    "f209",
+    "f127",
+    "f203",
+    "x06",
+    "f213",
+    "f029",
+    "x35",
+    "f133",
+    "f182",
+    "f465",
+    "f237",
+    "f141",
+    "f006",
+    "f139",
+    "f442",
+    "f454",
+    "f136",
+    "f115",
+    "f204",
+    "f434",
+    "f100",
+    "f146",
+    "f165",
+    "x07",
+    "f004",
+    "f232",
+    "f020",
+    "f060",
+    "f013",
+    "f444",
+    "f475",
+    "x23",
+    "f485",
+    "f464",
+    "f468",
+    "f458",
+    "f162",
+    "f192"
+   ],
+   "inverted_rot45": [
+    "x13",
+    "x02",
+    "f487",
+    "x28",
+    "f496",
+    "f421",
+    "x16",
+    "x36",
+    "f423",
+    "x15",
+    "f413",
+    "f471",
+    "f422",
+    "f452",
+    "f427",
+    "f077",
+    "x14",
+    "x29",
+    "f200",
+    "f120",
+    "f037",
+    "f494",
+    "x05",
+    "f486",
+    "f220",
+    "x37",
+    "x04",
+    "f041",
+    "f081",
+    "x21",
+    "f008",
+    "f418",
+    "x09",
+    "f107",
+    "x10",
+    "f429",
+    "x31",
+    "f175",
+    "f453",
+    "x33",
+    "x18",
+    "x39",
+    "f191",
+    "f451",
+    "f051",
+    "f230",
+    "x11",
+    "f414",
+    "f167",
+    "f185",
+    "x38",
+    "f108",
+    "x07",
+    "f148",
+    "f472",
+    "f446",
+    "x30",
+    "f121",
+    "f193",
+    "f209",
+    "f434",
+    "f127",
+    "f203",
+    "x06",
+    "x35",
+    "f133",
+    "f443",
+    "f182",
+    "f465",
+    "f237",
+    "f181",
+    "f141",
+    "f139",
+    "x20",
+    "f454",
+    "x25",
+    "f136",
+    "f115",
+    "f491",
+    "f204",
+    "f006",
+    "f100",
+    "f146",
+    "f165",
+    "x22",
+    "f213",
+    "f004",
+    "f232",
+    "f020",
+    "f029",
+    "f060",
+    "f013",
+    "f464",
+    "f495",
+    "x23",
+    "f476",
+    "f099",
+    "f458",
+    "f162"
+   ],
+   "mouse_sketch": [
+    "x13",
+    "x36",
+    "x02",
+    "f487",
+    "x28",
+    "f496",
+    "x14",
+    "f421",
+    "x29",
+    "x16",
+    "f423",
+    "x15",
+    "f413",
+    "f471",
+    "f422",
+    "f452",
+    "f077",
+    "f472",
+    "f427",
+    "f482",
+    "f200",
+    "f120",
+    "f037",
+    "f178",
+    "f494",
+    "x05",
+    "f486",
+    "f220",
+    "f008",
+    "x37",
+    "x04",
+    "f041",
+    "f081",
+    "x21",
+    "f107",
+    "f051",
+    "x39",
+    "f418",
+    "x09",
+    "x10",
+    "f429",
+    "x31",
+    "f175",
+    "x18",
+    "f453",
+    "f191",
+    "f108",
+    "f451",
+    "f230",
+    "x11",
+    "f414",
+    "f167",
+    "x33",
+    "x35",
+    "x06",
+    "f185",
+    "f209",
+    "x38",
+    "f148",
+    "f196",
+    "f141",
+    "f193",
+    "f119",
+    "f446",
+    "f465",
+    "f192",
+    "f121",
+    "f127",
+    "f203",
+    "f146",
+    "f100",
+    "f136",
+    "f084",
+    "f133",
+    "f443",
+    "f182",
+    "f237",
+    "f228",
+    "f020",
+    "f181",
+    "f244",
+    "x34",
+    "f139",
+    "x20",
+    "f466",
+    "f004",
+    "f454",
+    "f093",
+    "f115",
+    "f204",
+    "f434",
+    "f006",
+    "x23",
+    "f165",
+    "f213",
+    "x07",
+    "f232",
+    "f029",
+    "f060"
+   ]
+  }
+ },
+ "random_surprising": {
+  "5": 0.0,
+  "10": 0.008,
+  "20": 0.0355,
+  "40": 0.109,
+  "80": 0.244
+ },
+ "floor_surprising": {
+  "k": 4,
+  "margin": 0.0022,
+  "questions": [
+   {
+    "id": "f419",
+    "text": "Is the main subject of the drawing a swimming creature?",
+    "group": "object",
+    "rot90": 0.04,
+    "rot37": 0.04,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.23
+   },
+   {
+    "id": "f418",
+    "text": "Is the main subject of the drawing a flying creature?",
+    "group": "object",
+    "rot90": 0.04,
+    "rot37": 0.04,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.16
+   },
+   {
+    "id": "x05",
+    "text": "Does the drawing look like it would float on water?",
+    "group": "extra",
+    "rot90": 0.23,
+    "rot37": 0.21,
+    "inverted_rot45": 0.2,
+    "mouse_sketch": 0.21,
+    "wall_logo": 0.2,
+    "wall_median": 0.42
+   },
+   {
+    "id": "x32",
+    "text": "Does the drawing look like a sports ball?",
+    "group": "extra",
+    "rot90": 0.04,
+    "rot37": 0.03,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.01,
+    "wall_logo": 0.02,
+    "wall_median": 0.13
+   }
+  ],
+  "ranks": {
+   "upright": 4,
+   "rot180": 2,
+   "rot90": 1,
+   "rot37": 1,
+   "inverted_rot45": 1,
+   "mouse_sketch": 1,
+   "blurry_rot20": 102
+  }
+ },
+ "floor_margin02_surprising": {
+  "k": 12,
+  "margin": 0.0652,
+  "questions": [
+   {
+    "id": "f419",
+    "text": "Is the main subject of the drawing a swimming creature?",
+    "group": "object",
+    "rot90": 0.04,
+    "rot37": 0.04,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.23
+   },
+   {
+    "id": "f418",
+    "text": "Is the main subject of the drawing a flying creature?",
+    "group": "object",
+    "rot90": 0.04,
+    "rot37": 0.04,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.16
+   },
+   {
+    "id": "x05",
+    "text": "Does the drawing look like it would float on water?",
+    "group": "extra",
+    "rot90": 0.23,
+    "rot37": 0.21,
+    "inverted_rot45": 0.2,
+    "mouse_sketch": 0.21,
+    "wall_logo": 0.2,
+    "wall_median": 0.42
+   },
+   {
+    "id": "x32",
+    "text": "Does the drawing look like a sports ball?",
+    "group": "extra",
+    "rot90": 0.04,
+    "rot37": 0.03,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.01,
+    "wall_logo": 0.02,
+    "wall_median": 0.13
+   },
+   {
+    "id": "x10",
+    "text": "Does the drawing look angry?",
+    "group": "extra",
+    "rot90": 0.03,
+    "rot37": 0.04,
+    "inverted_rot45": 0.04,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.13
+   },
+   {
+    "id": "f453",
+    "text": "Is the main subject of the drawing a human body part?",
+    "group": "object",
+    "rot90": 0.03,
+    "rot37": 0.04,
+    "inverted_rot45": 0.05,
+    "mouse_sketch": 0.04,
+    "wall_logo": 0.03,
+    "wall_median": 0.2
+   },
+   {
+    "id": "f230",
+    "text": "Does the drawing look like a potato?",
+    "group": "object",
+    "rot90": 0.02,
+    "rot37": 0.02,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.02,
+    "wall_logo": 0.02,
+    "wall_median": 0.05
+   },
+   {
+    "id": "f006",
+    "text": "Does the drawing look like a ant?",
+    "group": "object",
+    "rot90": 0.05,
+    "rot37": 0.07,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.04,
+    "wall_logo": 0.05,
+    "wall_median": 0.1
+   },
+   {
+    "id": "f115",
+    "text": "Does the drawing look like a fish?",
+    "group": "object",
+    "rot90": 0.06,
+    "rot37": 0.04,
+    "inverted_rot45": 0.03,
+    "mouse_sketch": 0.05,
+    "wall_logo": 0.03,
+    "wall_median": 0.09
+   },
+   {
+    "id": "f041",
+    "text": "Does the drawing look like a bread?",
+    "group": "object",
+    "rot90": 0.04,
+    "rot37": 0.04,
+    "inverted_rot45": 0.05,
+    "mouse_sketch": 0.05,
+    "wall_logo": 0.04,
+    "wall_median": 0.11
+   },
+   {
+    "id": "x36",
+    "text": "Does the drawing look like it would be fun to play with?",
+    "group": "extra",
+    "rot90": 0.68,
+    "rot37": 0.6,
+    "inverted_rot45": 0.72,
+    "mouse_sketch": 0.48,
+    "wall_logo": 0.54,
+    "wall_median": 0.33
+   },
+   {
+    "id": "x31",
+    "text": "Does the drawing look like a road sign?",
+    "group": "extra",
+    "rot90": 0.12,
+    "rot37": 0.11,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.05,
+    "wall_logo": 0.09,
+    "wall_median": 0.34
+   }
+  ]
+ },
+ "fair_extras": {
+  "first_k_all_four": null,
+  "stable_k_all_four": null,
+  "curve": [
+   {
+    "k": 1,
+    "rot90": 232,
+    "rot37": 232,
+    "inverted_rot45": 232,
+    "mouse_sketch": 232
+   },
+   {
+    "k": 2,
+    "rot90": 152,
+    "rot37": 164,
+    "inverted_rot45": 199,
+    "mouse_sketch": 174
+   },
+   {
+    "k": 3,
+    "rot90": 91,
+    "rot37": 129,
+    "inverted_rot45": 113,
+    "mouse_sketch": 100
+   },
+   {
+    "k": 4,
+    "rot90": 59,
+    "rot37": 86,
+    "inverted_rot45": 68,
+    "mouse_sketch": 58
+   },
+   {
+    "k": 5,
+    "rot90": 19,
+    "rot37": 61,
+    "inverted_rot45": 21,
+    "mouse_sketch": 31
+   },
+   {
+    "k": 6,
+    "rot90": 13,
+    "rot37": 34,
+    "inverted_rot45": 17,
+    "mouse_sketch": 25
+   },
+   {
+    "k": 7,
+    "rot90": 6,
+    "rot37": 22,
+    "inverted_rot45": 11,
+    "mouse_sketch": 20
+   },
+   {
+    "k": 8,
+    "rot90": 5,
+    "rot37": 16,
+    "inverted_rot45": 10,
+    "mouse_sketch": 17
+   },
+   {
+    "k": 9,
+    "rot90": 5,
+    "rot37": 16,
+    "inverted_rot45": 9,
+    "mouse_sketch": 15
+   },
+   {
+    "k": 10,
+    "rot90": 3,
+    "rot37": 16,
+    "inverted_rot45": 8,
+    "mouse_sketch": 14
+   },
+   {
+    "k": 11,
+    "rot90": 4,
+    "rot37": 14,
+    "inverted_rot45": 8,
+    "mouse_sketch": 11
+   },
+   {
+    "k": 12,
+    "rot90": 4,
+    "rot37": 13,
+    "inverted_rot45": 8,
+    "mouse_sketch": 10
+   },
+   {
+    "k": 13,
+    "rot90": 3,
+    "rot37": 13,
+    "inverted_rot45": 6,
+    "mouse_sketch": 10
+   },
+   {
+    "k": 14,
+    "rot90": 3,
+    "rot37": 12,
+    "inverted_rot45": 4,
+    "mouse_sketch": 10
+   },
+   {
+    "k": 15,
+    "rot90": 3,
+    "rot37": 11,
+    "inverted_rot45": 3,
+    "mouse_sketch": 9
+   },
+   {
+    "k": 16,
+    "rot90": 3,
+    "rot37": 8,
+    "inverted_rot45": 2,
+    "mouse_sketch": 7
+   },
+   {
+    "k": 17,
+    "rot90": 2,
+    "rot37": 7,
+    "inverted_rot45": 2,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 18,
+    "rot90": 2,
+    "rot37": 7,
+    "inverted_rot45": 2,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 19,
+    "rot90": 2,
+    "rot37": 7,
+    "inverted_rot45": 2,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 20,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 2,
+    "mouse_sketch": 6
+   },
+   {
+    "k": 21,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 22,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 2,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 23,
+    "rot90": 2,
+    "rot37": 6,
+    "inverted_rot45": 7,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 24,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 7,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 25,
+    "rot90": 1,
+    "rot37": 5,
+    "inverted_rot45": 6,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 26,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 5,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 27,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 5,
+    "mouse_sketch": 5
+   },
+   {
+    "k": 28,
+    "rot90": 2,
+    "rot37": 5,
+    "inverted_rot45": 5,
+    "mouse_sketch": 5
+   }
+  ],
+  "questions_for_held_out": {
+   "rot90": [
+    "x13",
+    "x02",
+    "x28",
+    "x16",
+    "x36",
+    "x15",
+    "x14",
+    "x29",
+    "x05",
+    "x09"
+   ],
+   "rot37": [
+    "x13",
+    "x28",
+    "x02",
+    "x15",
+    "x16",
+    "x36",
+    "x14",
+    "x29",
+    "x37",
+    "x05"
+   ],
+   "inverted_rot45": [
+    "x13",
+    "x02",
+    "x28",
+    "x16",
+    "x36",
+    "x15",
+    "x14",
+    "x29",
+    "x05",
+    "x01"
+   ],
+   "mouse_sketch": [
+    "x13",
+    "x36",
+    "x02",
+    "x28",
+    "x14",
+    "x29",
+    "x16",
+    "x15",
+    "x05",
+    "x37"
+   ]
+  }
+ },
+ "random_extras": {
+  "5": 0.0045,
+  "10": 0.018,
+  "20": 0.078,
+  "40": 0.0
+ },
+ "floor_extras": {
+  "k": 5,
+  "margin": 0.0016,
+  "questions": [
+   {
+    "id": "x39",
+    "text": "Does the drawing look like it lives in a forest?",
+    "group": "extra",
+    "rot90": 0.02,
+    "rot37": 0.02,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.07
+   },
+   {
+    "id": "x17",
+    "text": "Does the drawing look like a plant?",
+    "group": "extra",
+    "rot90": 0.02,
+    "rot37": 0.02,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.04,
+    "wall_median": 0.14
+   },
+   {
+    "id": "x37",
+    "text": "Does the drawing look like it would smell nice?",
+    "group": "extra",
+    "rot90": 0.09,
+    "rot37": 0.12,
+    "inverted_rot45": 0.1,
+    "mouse_sketch": 0.1,
+    "wall_logo": 0.11,
+    "wall_median": 0.33
+   },
+   {
+    "id": "x33",
+    "text": "Does the drawing look like it is smiling?",
+    "group": "extra",
+    "rot90": 0.03,
+    "rot37": 0.04,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.04,
+    "wall_logo": 0.05,
+    "wall_median": 0.17
+   },
+   {
+    "id": "x31",
+    "text": "Does the drawing look like a road sign?",
+    "group": "extra",
+    "rot90": 0.12,
+    "rot37": 0.11,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.05,
+    "wall_logo": 0.09,
+    "wall_median": 0.34
+   }
+  ],
+  "ranks": {
+   "upright": 1,
+   "rot180": 1,
+   "rot90": 1,
+   "rot37": 1,
+   "inverted_rot45": 1,
+   "mouse_sketch": 1,
+   "blurry_rot20": 35
+  }
+ },
+ "floor_margin02_extras": {
+  "k": 8,
+  "margin": 0.0487,
+  "questions": [
+   {
+    "id": "x39",
+    "text": "Does the drawing look like it lives in a forest?",
+    "group": "extra",
+    "rot90": 0.02,
+    "rot37": 0.02,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.03,
+    "wall_median": 0.07
+   },
+   {
+    "id": "x17",
+    "text": "Does the drawing look like a plant?",
+    "group": "extra",
+    "rot90": 0.02,
+    "rot37": 0.02,
+    "inverted_rot45": 0.02,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.04,
+    "wall_median": 0.14
+   },
+   {
+    "id": "x37",
+    "text": "Does the drawing look like it would smell nice?",
+    "group": "extra",
+    "rot90": 0.09,
+    "rot37": 0.12,
+    "inverted_rot45": 0.1,
+    "mouse_sketch": 0.1,
+    "wall_logo": 0.11,
+    "wall_median": 0.33
+   },
+   {
+    "id": "x33",
+    "text": "Does the drawing look like it is smiling?",
+    "group": "extra",
+    "rot90": 0.03,
+    "rot37": 0.04,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.04,
+    "wall_logo": 0.05,
+    "wall_median": 0.17
+   },
+   {
+    "id": "x31",
+    "text": "Does the drawing look like a road sign?",
+    "group": "extra",
+    "rot90": 0.12,
+    "rot37": 0.11,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.05,
+    "wall_logo": 0.09,
+    "wall_median": 0.34
+   },
+   {
+    "id": "x11",
+    "text": "Does the drawing look like it is moving fast?",
+    "group": "extra",
+    "rot90": 0.06,
+    "rot37": 0.05,
+    "inverted_rot45": 0.05,
+    "mouse_sketch": 0.03,
+    "wall_logo": 0.04,
+    "wall_median": 0.11
+   },
+   {
+    "id": "x04",
+    "text": "Does the drawing look like it could swim?",
+    "group": "extra",
+    "rot90": 0.1,
+    "rot37": 0.07,
+    "inverted_rot45": 0.06,
+    "mouse_sketch": 0.07,
+    "wall_logo": 0.05,
+    "wall_median": 0.27
+   },
+   {
+    "id": "x36",
+    "text": "Does the drawing look like it would be fun to play with?",
+    "group": "extra",
+    "rot90": 0.68,
+    "rot37": 0.6,
+    "inverted_rot45": 0.72,
+    "mouse_sketch": 0.48,
+    "wall_logo": 0.54,
+    "wall_median": 0.33
+   }
+  ]
+ },
+ "floor_loo_all": {
+  "rot90": {
+   "k": 4,
+   "held_out_rank": 1
+  },
+  "rot37": {
+   "k": 4,
+   "held_out_rank": 1
+  },
+  "inverted_rot45": {
+   "k": 3,
+   "held_out_rank": 1
+  },
+  "mouse_sketch": {
+   "k": 4,
+   "held_out_rank": 1
+  }
+ },
+ "floor_loo_surprising": {
+  "rot90": {
+   "k": 6,
+   "held_out_rank": 1
+  },
+  "rot37": {
+   "k": 10,
+   "held_out_rank": 1
+  },
+  "inverted_rot45": {
+   "k": 8,
+   "held_out_rank": 1
+  },
+  "mouse_sketch": {
+   "k": 8,
+   "held_out_rank": 1
+  }
+ },
+ "floor_loo_extras": {
+  "rot90": {
+   "k": 11,
+   "held_out_rank": 1
+  },
+  "rot37": {
+   "k": 6,
+   "held_out_rank": 1
+  },
+  "inverted_rot45": {
+   "k": 7,
+   "held_out_rank": 1
+  },
+  "mouse_sketch": {
+   "k": 8,
+   "held_out_rank": 1
+  }
+ }
+}
